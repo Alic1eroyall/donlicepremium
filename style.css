@@ -1,0 +1,215 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: linear-gradient(135deg, purple, crimson);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Üst Menü */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo img {
+  height: 40px;
+}
+
+header nav {
+  display: flex;
+  gap: 15px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  background: rgba(255,255,255,0.1);
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Ana kısım */
+.hero {
+  margin-top: 120px;
+}
+
+.hero img {
+  width: 200px;
+  height: auto;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+.hero p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Sağdan gelen resim */
+.animated-img {
+  margin-top: 150px;
+  animation: slideInRight 2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Moderatörler */
+.mods {
+  margin-top: 150px;
+}
+
+.mods h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.mod-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.mod {
+  background: rgba(0,0,0,0.3);
+  padding: 20px;
+  border-radius: 15px;
+  width: 200px;
+  animation: fadeInUp 1.5s ease;
+}
+
+.mod img {
+  width: 100px;
+  border-radius: 50%;
+}
+
+.mod h3 {
+  margin: 10px 0 5px;
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Footer */
+footer {
+  margin-top: 100px;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+}
+.animated-img img {
+  width: 700px;   /* resmi büyütür */
+  max-width: 120%; /* ekrana sığması için */
+}
+
+.animated-img h2 {
+  font-size: 80px;   /* yazıyı büyütür */
+  margin-top: 20px;
+}
+.mod-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.mod {
+  background: rgba(0,0,0,0.3);
+  padding: 20px;
+  border-radius: 15px;
+  width: 200px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.mod img {
+  width: 100px;
+  border-radius: 50%;
+  transition: transform 0.4s ease; /* resim için ayrı animasyon */
+}
+
+.mod:hover {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.6);
+}
+
+.mod:hover img {
+  transform: scale(1.2); /* resim de biraz büyüsün hover’da */
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px; /* 30px sağdan ve soldan boşluk */
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+}
+#play-btn {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 24px;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+#play-btn {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 36px;  /* simge boyutu büyüdü */
+  width: 90px;       /* genişlik büyüdü */
+  height: 90px;      /* yükseklik büyüdü */
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
